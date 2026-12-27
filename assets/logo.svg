@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="splitsieve logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="24" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+  <!-- Left split (train) -->
+  <rect x="20" y="26" width="32" height="14" rx="4" fill="#38bdf8" opacity="0.95"/>
+  <rect x="20" y="46" width="32" height="14" rx="4" fill="#38bdf8" opacity="0.7"/>
+  <rect x="20" y="66" width="32" height="14" rx="4" fill="#38bdf8" opacity="0.45"/>
+  <rect x="20" y="86" width="32" height="10" rx="4" fill="#38bdf8" opacity="0.25"/>
+  <!-- Right split (test) -->
+  <rect x="68" y="26" width="32" height="14" rx="4" fill="#10b981" opacity="0.95"/>
+  <rect x="68" y="46" width="32" height="14" rx="4" fill="#10b981" opacity="0.7"/>
+  <rect x="68" y="66" width="32" height="14" rx="4" fill="#10b981" opacity="0.45"/>
+  <rect x="68" y="86" width="32" height="10" rx="4" fill="#10b981" opacity="0.25"/>
+  <!-- Central sieve barrier -->
+  <line x1="60" y1="18" x2="60" y2="102" stroke="url(#accent)" stroke-width="3.5" stroke-dasharray="6 5" stroke-linecap="round"/>
+  <!-- Blocked leak indicator -->
+  <circle cx="60" cy="53" r="9" fill="#0f172a" stroke="#f59e0b" stroke-width="2.5"/>
+  <path d="M56.5 49.5 L63.5 56.5 M63.5 49.5 L56.5 56.5" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

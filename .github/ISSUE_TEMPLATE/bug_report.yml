@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a defect, false positive, false negative, or crash in splitsieve.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do **not** attach private datasets or real PII. Use minimal synthetic data.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What went wrong and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps
+      description: Include the exact command and minimal synthetic input snippet.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: splitsieve & Python Version
+      placeholder: "splitsieve 0.1.0, Python 3.12, Windows/Linux/macOS"
+    validations:
+      required: true

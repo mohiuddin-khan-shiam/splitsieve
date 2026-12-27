@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a new audit rule, reporter format, or CLI option.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Gap
+      description: What dataset leakage or integrity issue should splitsieve catch?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the rule logic, CLI flags, or output format (stdlib-only if core).
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Compatibility
+      options:
+        - label: Compatible with zero mandatory third-party runtime dependencies
+          required: false

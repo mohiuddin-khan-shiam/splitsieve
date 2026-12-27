@@ -1,0 +1,9 @@
+account_group,signup_date,plan_tier,tenure_months,monthly_spend,support_tickets,review_text,churn
+grp_b1,2025-07-02,starter,6,34.0,1,Templates let our new coordinators publish release notes without guesswork,0
+grp_b1,2025-07-14,growth,10,92.0,4,Webhook payload ordering confused our downstream inventory consumer job,1
+grp_b2,2025-07-26,enterprise,21,235.0,0,Dedicated archive exports met our retention audit requirements smoothly,0
+grp_b2,2025-08-05,starter,3,28.0,3,Notification digests bundle unrelated projects into one noisy email,1
+grp_b3,2025-08-18,growth,15,99.0,1,Batch tagging accelerated our summer catalog cleanup across six teams,0
+grp_b3,2025-08-29,enterprise,19,245.0,3,Permissions modal hides inherited group policies behind nested menus,1
+grp_b4,2025-09-09,starter,9,37.0,0,Checklist widgets keep handoffs predictable between engineering shifts,0
+grp_b4,2025-09-20,growth,7,82.0,5,Charts flicker briefly whenever resizing the narrow analytics sidebar,1

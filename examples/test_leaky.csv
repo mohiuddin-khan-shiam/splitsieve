@@ -1,0 +1,9 @@
+patient_id,event_date,segment,age,post_outcome_score,dataset_version,legacy_notes,clinical_note,contact_info,outcome
+pat_104,2025-02-14,plus,63,0.96,v1,,Acute respiratory discomfort observed during clinic intake triage assessment today,none,1
+pat_111,2025-05-18,standard,49,0.11,v1,,Nutrition counseling visit reviewed daily hydration and fiber targets,none,0
+pat_201,2025-07-08,vip_beta,40,0.06,v1,note_a,Routine dermatology review completed with no suspicious lesions found,none,0
+pat_202,2025-07-19,standard,60,0.92,v1,note_b,Specialist referral triggered after abnormal screening ultrasound findings,taylor.synth@example.org,1
+pat_203,2025-08-03,plus,36,0.10,v1,note_c,Physical therapy check confirmed improved shoulder range of motion,none,0
+pat_204,2025-08-15,vip_beta,65,0.95,v1,note_d,Urgent outpatient review booked for progressive shortness of breath,none,1
+pat_205,2025-08-28,standard,44,0.13,v1,note_e,Baseline lipid panel returned within recommended reference intervals,none,0
+pat_206,2025-09-10,plus,57,0.90,v1,note_f,Repeat lab test confirmed high risk metabolic indicator trend,none,1

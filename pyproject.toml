@@ -1,0 +1,95 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "splitsieve"
+version = "0.1.0"
+description = "Zero-infrastructure ML dataset leakage, split integrity, and target-signal auditor for CSV, TSV, and JSONL pipelines."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "S. M. Mohiuddin Khan Shiam" },
+]
+keywords = [
+    "machine-learning",
+    "data-leakage",
+    "dataset-audit",
+    "train-test-split",
+    "data-quality",
+    "pii-detection",
+    "sarif",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+    "mypy>=1.10.0",
+]
+
+[project.scripts]
+splitsieve = "splitsieve.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mohiuddin-khan-shiam/splitsieve"
+Repository = "https://github.com/mohiuddin-khan-shiam/splitsieve"
+Issues = "https://github.com/mohiuddin-khan-shiam/splitsieve/issues"
+Changelog = "https://github.com/mohiuddin-khan-shiam/splitsieve/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/splitsieve"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/splitsieve",
+    "tests",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_unused_configs = true
+warn_unreachable = true
+mypy_path = "src"
+packages = ["splitsieve"]

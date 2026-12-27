@@ -1,0 +1,17 @@
+account_group,signup_date,plan_tier,tenure_months,monthly_spend,support_tickets,review_text,churn
+grp_a1,2025-01-05,starter,4,29.0,1,Simple dashboard helps our small studio track weekly invoices cleanly,0
+grp_a1,2025-01-12,growth,11,89.0,1,Alerts fire reliably whenever pipeline latency crosses our target threshold,1
+grp_a2,2025-01-24,enterprise,18,240.0,3,Onboarding guide explained role permissions clearly for our finance department,0
+grp_a2,2025-02-03,starter,2,31.0,4,Mobile view loads slowly on older phones during morning commute,1
+grp_a3,2025-02-15,growth,14,95.0,2,Export scheduling saves our analysts several hours every Friday afternoon,0
+grp_a3,2025-02-28,enterprise,26,260.0,2,Single sign on setup worked after adjusting one certificate flag,1
+grp_a4,2025-03-09,starter,7,35.0,4,Keyboard shortcuts make triaging incoming customer messages noticeably faster,0
+grp_a4,2025-03-21,growth,9,79.0,3,Billing breakdown lacked clarity around temporary burst usage charges,1
+grp_a5,2025-04-02,enterprise,30,275.0,0,Audit logs integrate directly with our internal warehouse archive jobs,0
+grp_a5,2025-04-14,starter,3,27.0,0,Search filters reset unexpectedly whenever switching browser tabs quickly,1
+grp_a6,2025-04-27,growth,16,105.0,3,Webhook retries handled a brief network maintenance window without loss,0
+grp_a6,2025-05-08,enterprise,22,225.0,4,Custom report builder crashed twice while pivoting large quarterly tables,1
+grp_a7,2025-05-19,starter,8,33.0,1,Dark mode contrast feels comfortable during extended evening review sessions,0
+grp_a7,2025-05-30,growth,6,85.0,2,Documentation examples for pagination should include nested response fields,1
+grp_a8,2025-06-11,enterprise,24,250.0,2,Regional backups replicated quickly across both primary cloud locations,0
+grp_a8,2025-06-25,starter,5,39.0,3,Calendar sync skipped recurring team standups after timezone change,1

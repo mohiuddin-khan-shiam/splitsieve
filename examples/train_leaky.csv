@@ -1,0 +1,15 @@
+patient_id,event_date,segment,age,post_outcome_score,dataset_version,legacy_notes,clinical_note,contact_info,outcome
+pat_101,2025-01-10,standard,34,0.08,v1,,Routine checkup completed normally without any acute symptoms reported,none,0
+pat_102,2025-01-22,standard,51,0.94,v1,,Followup escalation requested after persistent fever and elevated pulse,alex.demo@example.com,1
+pat_103,2025-02-05,plus,42,0.12,v1,migrated,Annual physical examination showed steady blood pressure and healthy vitals,none,0
+pat_104,2025-02-18,plus,63,0.97,v1,,Acute respiratory discomfort observed during clinic intake triage assessment,555-010-1234,1
+pat_105,2025-03-01,standard,29,0.05,v1,,Patient reported mild seasonal congestion and declined additional medication,none,0
+pat_106,2025-03-14,plus,58,0.91,v1,,Elevated biomarker reading confirmed on repeat laboratory panel today,123-45-6789,1
+pat_107,2025-03-27,standard,45,0.14,v1,,Scheduled preventive screening finished with normal baseline metrics recorded,none,0
+pat_108,2025-04-09,plus,67,0.98,v1,,Immediate cardiology referral issued following irregular telemetry trace event,4111-1111-1111-1111,1
+pat_109,2025-04-21,standard,38,0.09,v1,,Minor ankle sprain treated conservatively with rest and ice compress,none,0
+pat_110,2025-05-04,plus,55,0.93,v1,,Hospital observation initiated after recurrent dizzy spells this morning,none,1
+pat_111,2025-05-18,standard,49,0.11,v1,,Nutrition counseling visit reviewed daily hydration and fiber targets,none,0
+pat_112,2025-06-02,plus,61,0.95,v1,,Diagnostic imaging scheduled urgently for persistent lower abdominal pain,none,1
+pat_113,2025-06-15,standard,33,0.07,v1,,Vaccination booster administered cleanly with fifteen minute wait completed,none,0
+pat_113,2025-06-15,standard,33,0.07,v1,,Vaccination booster administered cleanly with fifteen minute wait completed,none,0

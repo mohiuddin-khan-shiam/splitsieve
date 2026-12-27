@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: splitsieve
+message: "If you use splitsieve in research or benchmark pipelines, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Shiam
+    given-names: S. M. Mohiuddin Khan
+repository-code: "https://github.com/mohiuddin-khan-shiam/splitsieve"
+url: "https://github.com/mohiuddin-khan-shiam/splitsieve"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-27
+abstract: "Zero-infrastructure ML dataset leakage, split integrity, and target-signal auditor for CSV, TSV, and JSONL pipelines."
+keywords:
+  - machine-learning
+  - data-leakage
+  - dataset-audit
+  - train-test-split
+  - pii-detection
+  - sarif

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Report
+    url: https://github.com/mohiuddin-khan-shiam/splitsieve/security/advisories/new
+    about: Privately report security issues, XSS bypasses, or PII exposure bugs.

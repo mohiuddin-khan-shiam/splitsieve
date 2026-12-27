@@ -1,0 +1,80 @@
+name: Weekly Maintenance
+
+on:
+  schedule:
+    - cron: "13 5 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health-check:
+    name: Tests, Audit Self-Check & Doc Link Verification
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install dev environment
+        run: uv sync --extra dev
+
+      - name: Run tests, lint, and typecheck
+        id: checks
+        run: |
+          set -euo pipefail
+          uv run pytest
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run mypy src
+
+      - name: Self-audit clean and leaky examples
+        run: |
+          set -euo pipefail
+          uv run splitsieve compare examples/train_clean.csv examples/test_clean.csv \
+            --target-col churn --group-col account_group \
+            --time-col signup_date --text-col review_text \
+            --format markdown >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          set +e
+          uv run splitsieve compare examples/train_leaky.csv examples/test_leaky.csv \
+            --target-col outcome --group-col patient_id \
+            --time-col event_date --text-col clinical_note \
+            --format markdown >> "$GITHUB_STEP_SUMMARY"
+          leaky_rc=$?
+          set -e
+          echo "Leaky example exit code: ${leaky_rc}"
+          test "${leaky_rc}" -eq 2
+
+      - name: Verify relative Markdown links
+        run: |
+          uv run python - <<'PY'
+          import re
+          from pathlib import Path
+
+          root = Path(".")
+          link_re = re.compile(r"\[[^\]]+\]\(([^)#]+)(?:#[^)]*)?\)")
+          broken = []
+          for md_file in sorted(root.rglob("*.md")):
+              if any(part.startswith(".") for part in md_file.parts if part != ".github"):
+                  continue
+              text = md_file.read_text(encoding="utf-8")
+              for target in link_re.findall(text):
+                  if target.startswith(("http://", "https://", "mailto:")):
+                      continue
+                  resolved = (md_file.parent / target).resolve()
+                  if not resolved.exists():
+                      broken.append(f"{md_file} -> {target}")
+          if broken:
+              print("Broken relative links detected:")
+              for item in broken:
+                  print(f"  - {item}")
+              raise SystemExit(1)
+          print("All relative Markdown links resolved successfully.")
+          PY
